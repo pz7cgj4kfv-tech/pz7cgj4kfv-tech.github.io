@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[54852,["/v3/_next/static/chunks/0gg3ifd860ke4.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1jxpgiz6e8tms.js","/v3/_next/static/chunks/2qxagtpqibjnk.js"],"default"]
+3:I[82984,["/v3/_next/static/chunks/0gg3ifd860ke4.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1jxpgiz6e8tms.js","/v3/_next/static/chunks/2qxagtpqibjnk.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"KTX_gDxT1L72Q4HTM1ZIl"}

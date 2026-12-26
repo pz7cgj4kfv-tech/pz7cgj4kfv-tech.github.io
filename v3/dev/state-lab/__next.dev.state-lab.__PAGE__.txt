@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
-2:I[21195,["/v3/_next/static/chunks/0gg3ifd860ke4.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1jxpgiz6e8tms.js","/v3/_next/static/chunks/09o295ov7ow6e.js"],"ClientPageRoot"]
-3:I[86799,["/v3/_next/static/chunks/0gg3ifd860ke4.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1jxpgiz6e8tms.js","/v3/_next/static/chunks/09o295ov7ow6e.js","/v3/_next/static/chunks/0x_i3em802hm4.js","/v3/_next/static/chunks/0lsjavjeuoshk.js"],"default"]
-6:I[53044,["/v3/_next/static/chunks/0gg3ifd860ke4.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1jxpgiz6e8tms.js","/v3/_next/static/chunks/09o295ov7ow6e.js"],"OutletBoundary"]
+2:I[21195,["/v3/_next/static/chunks/0gg3ifd860ke4.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1jxpgiz6e8tms.js","/v3/_next/static/chunks/2qxagtpqibjnk.js"],"ClientPageRoot"]
+3:I[86799,["/v3/_next/static/chunks/0gg3ifd860ke4.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1jxpgiz6e8tms.js","/v3/_next/static/chunks/2qxagtpqibjnk.js","/v3/_next/static/chunks/0x_i3em802hm4.js","/v3/_next/static/chunks/0lsjavjeuoshk.js"],"default"]
+6:I[53044,["/v3/_next/static/chunks/0gg3ifd860ke4.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1jxpgiz6e8tms.js","/v3/_next/static/chunks/2qxagtpqibjnk.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/v3/_next/static/chunks/0x_i3em802hm4.js","async":true}],["$","script","script-1",{"src":"/v3/_next/static/chunks/0lsjavjeuoshk.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"SuWMzO9w42QFkAW2lI6_F"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/v3/_next/static/chunks/0x_i3em802hm4.js","async":true}],["$","script","script-1",{"src":"/v3/_next/static/chunks/0lsjavjeuoshk.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"KTX_gDxT1L72Q4HTM1ZIl"}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null
