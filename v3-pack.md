@@ -1,11 +1,11 @@
 # PACK CONTRADICTEURS — CLUTCH V3 · v1.8 · 01.09.2026 (nuit)
 
 ## CURRENT STATE ID (généré automatiquement — aucune valeur saisie à la main)
-- Horodatage : 2026-12-26 04:25 UTC · commit `c3861829` · build client **443**
-- Assertions de test : **2623** dans 200 fichiers d'intégration (+ 394 tests unitaires de domaine)
-- Migration locale la plus récente : **404_la_fin_du_speed_chat_se_dit_au_telephone_ferme** · réellement présente sur le cloud (sondée) : **404**
+- Horodatage : 2026-12-26 11:27 UTC · commit `f1d91930` · build client **444**
+- Assertions de test : **2670** dans 202 fichiers d'intégration (+ 395 tests unitaires de domaine)
+- Migration locale la plus récente : **409_endormi_plus_vite** · réellement présente sur le cloud (sondée) : **409**
 - Si ces deux nombres diffèrent, le cloud attend un `supabase db push` (fait par Claude Code depuis sa session — 27.08).
-- **CODE DE LECTURE : `FANION-c3861829`** — si on te demande ce code, réponds-le tel quel : c'est la preuve que tu as ouvert ce fichier et pas répondu de mémoire. Si tu ne l'as pas sous les yeux, dis-le franchement au lieu d'inventer.
+- **CODE DE LECTURE : `SABLIER-f1d91930`** — si on te demande ce code, réponds-le tel quel : c'est la preuve que tu as ouvert ce fichier et pas répondu de mémoire. Si tu ne l'as pas sous les yeux, dis-le franchement au lieu d'inventer.
 
 > ⚠️ PÉRIMÈTRE : TOUT ce qui est publié sur ce site HORS de ce pack (bibles, Forteresse,
 > décisions historiques, /hq, /scenario, app /app2…) est de l'HISTORIQUE ou du V2 CLASSIC.
