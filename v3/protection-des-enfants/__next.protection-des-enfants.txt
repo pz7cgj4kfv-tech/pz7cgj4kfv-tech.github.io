@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
-2:I[54852,["/v3/_next/static/chunks/0nleeelc7xwjh.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1obidsetj63yp.js","/v3/_next/static/chunks/42-8iyqm0h8pj.js"],"default"]
-3:I[82984,["/v3/_next/static/chunks/0nleeelc7xwjh.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1obidsetj63yp.js","/v3/_next/static/chunks/42-8iyqm0h8pj.js"],"default"]
+2:I[54852,["/v3/_next/static/chunks/0-r55l4h3-kyb.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1obidsetj63yp.js","/v3/_next/static/chunks/0bsrm3seouolf.js"],"default"]
+3:I[82984,["/v3/_next/static/chunks/0-r55l4h3-kyb.js","/v3/_next/static/chunks/255eoc7ae9iqb.js","/v3/_next/static/chunks/1obidsetj63yp.js","/v3/_next/static/chunks/0bsrm3seouolf.js"],"default"]
 4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"uBYxiWNf81-DEaSdkWVqb"}
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"m99HoC_aE_ZGF6DKizonH"}
