@@ -2,7 +2,7 @@
 <!-- 09.11 · « Annuler le RDV » (maquette de Mel, RDV.pdf) : son calendrier coché (rdv-fixe.svg) en gris, dans son rond blanc barré.
      Montage de ses dessins par Claude, en attendant son fichier. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="240.96 364.23 113.39 113.39">
-<circle cx="297.655" cy="420.922" r="56" fill="#532A45"/>
+<circle cx="297.655" cy="420.922" r="56.2" fill="#532A45"/>
 <g transform="translate(297.655 420.922) scale(0.92) translate(-297.655 -420.922)"><g>
 	
 	<g>
@@ -27,13 +27,9 @@
 				c2.066,0,3.77,1.707,3.77,3.777v14.387C315.52,405.281,313.816,406.98,311.75,406.98z"/>
 		</g>
 	</g>
-	<path fill="#E6358B" d="M297.656,477.617c-31.262,0-56.695-25.441-56.695-56.695c0-31.262,25.434-56.691,56.695-56.691
-		s56.691,25.43,56.691,56.691C354.348,452.176,328.918,477.617,297.656,477.617z M297.656,367.875
-		c-29.25,0-53.047,23.797-53.047,53.047c0,29.254,23.797,53.047,53.047,53.047c29.246,0,53.043-23.793,53.043-53.047
-		C350.699,391.672,326.902,367.875,297.656,367.875z"/>
 </g>
 </g>
-<line x1="261" y1="384" x2="334" y2="457" stroke="#532A45" stroke-width="12"/>
-<circle cx="297.655" cy="420.922" r="52" fill="none" stroke="#7C5B6F" stroke-width="7"/>
-<line x1="261" y1="384" x2="334" y2="457" stroke="#7C5B6F" stroke-width="7"/>
+<line x1="258.4" y1="381.7" x2="336.9" y2="460.1" stroke="#532A45" stroke-width="12"/>
+<circle cx="297.655" cy="420.922" r="55.79" fill="none" stroke="#7C5B6F" stroke-width="1.81"/><!-- V3-576 (Mel, 29.12) : l'anneau aussi fin que « Y aller » -->
+<line x1="258.4" y1="381.7" x2="336.9" y2="460.1" stroke="#7C5B6F" stroke-width="7"/>
 </svg>
