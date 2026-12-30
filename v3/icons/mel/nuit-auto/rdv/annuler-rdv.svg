@@ -30,6 +30,6 @@
 </g>
 </g>
 <line x1="258.4" y1="381.7" x2="336.9" y2="460.1" stroke="#532A45" stroke-width="12"/>
-<circle cx="297.655" cy="420.922" r="55.79" fill="none" stroke="#7C5B6F" stroke-width="1.81"/><!-- V3-576 (Mel, 29.12) : l'anneau aussi fin que « Y aller » -->
+<circle cx="297.655" cy="420.922" r="54.9" fill="none" stroke="#7C5B6F" stroke-width="3.6"/><!-- BUG-697 (Mel, 29.12, son mail) : l'anneau aussi épais que celui des autres boutons ; V3-576 l'avait trop aminci -->
 <line x1="258.4" y1="381.7" x2="336.9" y2="460.1" stroke="#7C5B6F" stroke-width="7"/>
 </svg>
